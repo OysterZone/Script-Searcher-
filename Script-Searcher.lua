@@ -2,6 +2,8 @@
 -- Search ScriptBlox / RScripts / RoScripts / RobloxScripts / Pastebin (Lua only) / GitHub + GitLab + Codeberg (Lua repos), or paste a link.
 -- Links work with or without https:// (pastebin.com/abc, github.com/user/repo/blob/main/x.lua ...) from ANY tab.
 -- Browse details, view code, copy raw links, Execute or Copy.
+-- Warning:If You 
+
 
 if getgenv and getgenv().ScriptSearcher and getgenv().ScriptSearcher.Unload then
     pcall(getgenv().ScriptSearcher.Unload)
